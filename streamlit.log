@@ -1,0 +1,14 @@
+
+  You can now view your Streamlit app in your browser.
+
+  Network URL: http://192.168.18.40:8501
+  External URL: http://38.250.148.169:8501
+
+  For better performance, install the Watchdog module:
+
+  $ xcode-select --install
+  $ pip install watchdog
+            
+Device set to use mps:0
+2025-12-04 17:58:00.858 Examining the path of torch.classes raised: Tried to instantiate class '__path__._path', but it does not exist! Ensure that it is registered via torch::class_
+2025-12-04 17:58:25.762 Examining the path of torch.classes raised: Tried to instantiate class '__path__._path', but it does not exist! Ensure that it is registered via torch::class_

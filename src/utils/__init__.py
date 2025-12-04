@@ -1,1 +1,4 @@
-# Utils module for clinical assistant
+# -*- coding: utf-8 -*-
+"""
+__init__.py for utils package
+"""
